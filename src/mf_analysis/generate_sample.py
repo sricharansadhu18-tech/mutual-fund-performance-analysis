@@ -125,7 +125,7 @@ def generate_sample_funds(n: int = 2600, seed: int = 42) -> pd.DataFrame:
             aum = abs(rng.lognormal(7.1, 1.0))
             age = abs(rng.normal(8.5, 3.5))
             rating = int(np.clip(rng.integers(2, 6), 1, 5))
-        else:  # Index — lower expense
+        else:  # Index: lower expense
             ret_1y = rng.normal(15, 8)
             ret_3y = rng.normal(32, 10)
             expense = abs(rng.normal(0.28, 0.08))

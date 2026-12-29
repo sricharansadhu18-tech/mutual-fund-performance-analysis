@@ -12,7 +12,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Mutual Fund Performance Analysis",
   description:
-    "Mutual fund performance analysis dashboard — Python scoring pipeline with interactive portfolio insights.",
+    "Mutual fund performance analysis dashboard: Python scoring pipeline with interactive portfolio insights.",
 };
 
 export default function RootLayout({
