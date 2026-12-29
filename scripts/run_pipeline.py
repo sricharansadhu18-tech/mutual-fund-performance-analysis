@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""End-to-end pipeline: sample (optional) → clean → score → export artifacts."""
+"""Run the pipeline: sample (optional) → clean → score → export artifacts."""
 
 from __future__ import annotations
 

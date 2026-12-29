@@ -489,7 +489,7 @@ export default function Dashboard({ summary, funds }: Props) {
           <section className="panel mb-6 overflow-hidden rounded-2xl">
             <div className="border-b border-[var(--line)] px-4 py-4 sm:px-5">
               <h2 className="display text-xl">
-                Pipeline top 30 — low risk, high return score
+                Pipeline top 30: low risk, high return score
               </h2>
               <p className="mt-1 text-sm text-[var(--muted)]">
                 Ranked by composite score (3Y return, 1Y return, low expense,

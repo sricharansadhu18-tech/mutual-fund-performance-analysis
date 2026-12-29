@@ -1,7 +1,7 @@
 # Mutual Fund Performance Analysis
 Live link -  https://mutual-fund-performance-analysis.vercel.app
 
-Mutual fund analytics project using Python and an interactive web dashboard — clean schemes, score low-risk / high-return quality, and rank a Top 30 shortlist. Processed CSVs are ready for Power BI as well.
+Mutual fund analytics project using Python and an interactive web dashboard: clean schemes, score low-risk / high-return quality, and rank a Top 30 shortlist. Processed CSVs are ready for Power BI as well.
 
 **What you get**
 
@@ -21,7 +21,7 @@ Mutual fund analytics project using Python and an interactive web dashboard — 
 │   ├── raw/mutual_funds_sample.csv      # source universe
 │   └── processed/                       # pipeline outputs
 ├── src/mf_analysis/                     # clean → score → insights
-├── scripts/run_pipeline.py              # end-to-end CLI
+├── scripts/run_pipeline.py              # runs the full pipeline
 ├── notebooks/mutual_fund_analysis.ipynb
 ├── dashboard/                           # Next.js interactive dashboard
 ├── powerbi/README.md                    # desktop Power BI guide
@@ -120,6 +120,6 @@ python scripts/run_pipeline.py --input path/to/your_funds.csv
 
 ## License
 
-MIT — use freely for portfolios, learning, and demos.
+MIT. Free to use for portfolios, learning and demos.
 
 **Disclaimer:** This project is for educational / analytical demonstration only. It is not investment advice.
